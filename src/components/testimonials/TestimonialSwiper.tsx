@@ -395,16 +395,16 @@ export function TestimonialSwiper() {
                       ))}
                     </div>
 
-                    <div className="mb-3 flex-1">
-                      <p className="font-body text-xs leading-relaxed text-foreground/80 sm:text-sm">{previewText}</p>
-                      {isTruncated && <span className="mt-1 block text-xs text-muted-foreground">Toque para ler completo</span>}
+                    <div className="mb-3 flex-1 rounded-2xl border border-white/30 bg-white/5 px-3 py-3">
+                      <p className="font-body text-xs leading-relaxed text-white/95 sm:text-sm">{previewText}</p>
+                      {isTruncated && <span className="mt-1 block text-xs text-white/75">Toque para ler completo</span>}
                     </div>
 
                     <div className="mt-auto flex items-end justify-between gap-3">
                       <div>
-                        <p className="font-body text-xs font-semibold text-foreground">{review.name}</p>
+                        <p className="font-body text-xs font-semibold text-white/95">{review.name}</p>
                         {review.publishedLabel && (
-                          <p className="font-body text-[11px] text-muted-foreground">{review.publishedLabel}</p>
+                          <p className="font-body text-[11px] text-white/75">{review.publishedLabel}</p>
                         )}
                       </div>
                     </div>
@@ -546,7 +546,7 @@ export function TestimonialSwiper() {
                   />
                 ))}
               </div>
-              <p className="whitespace-pre-line font-body text-sm leading-relaxed text-foreground/85">
+              <p className="whitespace-pre-line font-body text-sm leading-relaxed text-white/95">
                 {textModalReview.text}
               </p>
             </div>
